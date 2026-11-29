@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:38:54.835427+00:00",
+  "generated_at": "2026-11-29T11:49:57.743323+00:00",
   "summary": {
     "source_repositories": 5,
     "unique_api_sites": 142,
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 82,
-      "score": 1023
+      "api_count": 78,
+      "score": 1007
     },
     {
       "name": "heardic/shipinyuan",
@@ -147,26 +147,6 @@
       ]
     },
     {
-      "name": "🎬新浪资源",
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-      "detail": "https://xinlangapi.com",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-新浪点播",
-        "TV-新浪资源",
-        "新浪资源阿",
-        "🎬新浪资源"
-      ]
-    },
-    {
       "name": "🎬无尽影视",
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "detail": "https://wujinzy.com",
@@ -238,24 +218,6 @@
         "TV-旺旺资源",
         "旺旺|点播",
         "🎬旺旺资源"
-      ]
-    },
-    {
-      "name": "🎬暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-暴风资源",
-        "🎬暴风资源"
       ]
     },
     {
@@ -476,6 +438,41 @@
       ]
     },
     {
+      "name": "🎬新浪资源",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "https://xinlangapi.com",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-新浪点播",
+        "新浪资源阿",
+        "🎬新浪资源"
+      ]
+    },
+    {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-暴风资源",
+        "🎬暴风资源"
+      ]
+    },
+    {
       "name": "🎬极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com",
@@ -627,23 +624,6 @@
       ]
     },
     {
-      "name": "🎬金鹰点播",
-      "api": "https://jinyingzy.com/api.php/provide/vod",
-      "detail": "https://jinyingzy.com",
-      "adult": false,
-      "consensus": 4,
-      "sources": [
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-金鹰点播",
-        "🎬金鹰点播"
-      ]
-    },
-    {
       "name": "🎬非凡资源",
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "detail": "https://cj.ffzyapi.com",
@@ -776,11 +756,26 @@
         "TV-百度云资源",
         "🎬百度云zy"
       ]
+    },
+    {
+      "name": "🎬豆瓣资源",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "detail": "https://dbzy.tv",
+      "adult": false,
+      "consensus": 3,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "🎬豆瓣资源"
+      ]
     }
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-11-28T11:38:54.454701+00:00",
+    "generated_at": "2026-11-29T11:49:57.152433+00:00",
     "target_file": "full-plus18.json",
     "total_apis": 142,
     "current_success": 93,
@@ -789,7 +784,7 @@
     "healthy_apis": 89,
     "subhealthy_apis": 6,
     "unhealthy_apis": 47,
-    "average_availability_rate": 0.6604627766599598,
+    "average_availability_rate": 0.659959758551308,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
