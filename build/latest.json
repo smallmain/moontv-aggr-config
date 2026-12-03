@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:55:00.445863+00:00",
+  "generated_at": "2026-12-03T02:02:34.324135+00:00",
   "summary": {
     "source_repositories": 5,
     "unique_api_sites": 145,
@@ -68,7 +68,7 @@
     "full_plus18": {
       "json": "full-plus18.json",
       "txt": "full-plus18.txt",
-      "api_count": 97
+      "api_count": 96
     }
   },
   "top_sites": [
@@ -783,16 +783,16 @@
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-01T20:54:59.883765+00:00",
+    "generated_at": "2026-12-03T02:02:33.568497+00:00",
     "target_file": "full-plus18.json",
     "total_apis": 145,
     "current_success": 95,
     "current_failure": 50,
-    "enabled_apis": 97,
+    "enabled_apis": 96,
     "healthy_apis": 89,
-    "subhealthy_apis": 8,
-    "unhealthy_apis": 48,
-    "average_availability_rate": 0.6586206896551724,
+    "subhealthy_apis": 7,
+    "unhealthy_apis": 49,
+    "average_availability_rate": 0.6576354679802956,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
