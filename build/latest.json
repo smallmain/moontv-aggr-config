@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T04:08:35.823380+00:00",
+  "generated_at": "2026-12-05T11:49:03.275117+00:00",
   "summary": {
     "source_repositories": 5,
     "unique_api_sites": 144,
-    "safe_api_sites": 92,
-    "adult_api_sites": 52,
+    "safe_api_sites": 93,
+    "adult_api_sites": 51,
     "failed_sources": 0
   },
   "sources": [
@@ -53,17 +53,17 @@
     "lite": {
       "json": "lite.json",
       "txt": "lite.txt",
-      "api_count": 36
+      "api_count": 37
     },
     "lite_plus18": {
       "json": "lite-plus18.json",
       "txt": "lite-plus18.txt",
-      "api_count": 59
+      "api_count": 60
     },
     "full": {
       "json": "full.json",
       "txt": "full.txt",
-      "api_count": 63
+      "api_count": 64
     },
     "full_plus18": {
       "json": "full-plus18.json",
@@ -72,6 +72,25 @@
     }
   },
   "top_sites": [
+    {
+      "name": "🎬U酷影视",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "detail": "https://www.ukuzy.com",
+      "adult": false,
+      "consensus": 5,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "oooopera/moontv_config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-U酷资源",
+        "🎬U酷88",
+        "🎬U酷影视"
+      ]
+    },
     {
       "name": "🎬iKun资源",
       "api": "https://ikunzyapi.com/api.php/provide/vod",
@@ -461,24 +480,6 @@
       ]
     },
     {
-      "name": "🎬U酷影视",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "detail": "https://www.ukuzy.com",
-      "adult": false,
-      "consensus": 4,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-U酷资源",
-        "🎬U酷88",
-        "🎬U酷影视"
-      ]
-    },
-    {
       "name": "🎬优质资源",
       "api": "https://api.yzzy-api.com/inc/apijson.php",
       "detail": "https://1080zyk4.com",
@@ -730,6 +731,22 @@
       ]
     },
     {
+      "name": "🎬U酷资源",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "detail": "https://api.ukuapi.com",
+      "adult": false,
+      "consensus": 3,
+      "sources": [
+        "heardic/shipinyuan",
+        "oooopera/moontv_config",
+        "qianqikun/LunaTV-config"
+      ],
+      "observed_names": [
+        "TV-U酷资源",
+        "🎬U酷资源"
+      ]
+    },
+    {
       "name": "🎬天涯资源",
       "api": "https://tyyszy.com/api.php/provide/vod",
       "detail": "https://tyyszy.com",
@@ -761,35 +778,20 @@
         "TV-百度云资源",
         "🎬百度云zy"
       ]
-    },
-    {
-      "name": "🎬豆瓣资源",
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
-      "detail": "https://dbzy.tv",
-      "adult": false,
-      "consensus": 3,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "🎬豆瓣资源"
-      ]
     }
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-04T04:08:35.342018+00:00",
+    "generated_at": "2026-12-05T11:49:02.780862+00:00",
     "target_file": "full-plus18.json",
     "total_apis": 144,
-    "current_success": 94,
-    "current_failure": 50,
+    "current_success": 93,
+    "current_failure": 51,
     "enabled_apis": 96,
-    "healthy_apis": 89,
-    "subhealthy_apis": 7,
+    "healthy_apis": 88,
+    "subhealthy_apis": 8,
     "unhealthy_apis": 48,
-    "average_availability_rate": 0.6617063492063493,
+    "average_availability_rate": 0.6597222222222222,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
