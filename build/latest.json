@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T11:45:48.544276+00:00",
+  "generated_at": "2026-12-07T13:08:32.390612+00:00",
   "summary": {
     "source_repositories": 5,
-    "unique_api_sites": 145,
-    "safe_api_sites": 93,
-    "adult_api_sites": 52,
+    "unique_api_sites": 142,
+    "safe_api_sites": 92,
+    "adult_api_sites": 50,
     "failed_sources": 0
   },
   "sources": [
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 84,
-      "score": 1031
+      "api_count": 77,
+      "score": 1003
     },
     {
       "name": "heardic/shipinyuan",
@@ -53,22 +53,22 @@
     "lite": {
       "json": "lite.json",
       "txt": "lite.txt",
-      "api_count": 37
+      "api_count": 35
     },
     "lite_plus18": {
       "json": "lite-plus18.json",
       "txt": "lite-plus18.txt",
-      "api_count": 60
+      "api_count": 58
     },
     "full": {
       "json": "full.json",
       "txt": "full.txt",
-      "api_count": 64
+      "api_count": 61
     },
     "full_plus18": {
       "json": "full-plus18.json",
       "txt": "full-plus18.txt",
-      "api_count": 97
+      "api_count": 92
     }
   },
   "top_sites": [
@@ -147,26 +147,6 @@
       ]
     },
     {
-      "name": "🎬新浪资源",
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
-      "detail": "https://xinlangapi.com",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-新浪点播",
-        "TV-新浪资源",
-        "新浪资源阿",
-        "🎬新浪资源"
-      ]
-    },
-    {
       "name": "🎬无尽影视",
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "detail": "https://wujinzy.com",
@@ -238,6 +218,24 @@
         "TV-旺旺资源",
         "旺旺|点播",
         "🎬旺旺资源"
+      ]
+    },
+    {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv",
+      "adult": false,
+      "consensus": 5,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "oooopera/moontv_config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-暴风资源",
+        "🎬暴风资源"
       ]
     },
     {
@@ -314,24 +312,6 @@
       ]
     },
     {
-      "name": "🎬红牛资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "detail": "https://www.hongniuzy.com",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-红牛资源",
-        "🎬红牛资源"
-      ]
-    },
-    {
       "name": "🎬茅台资源",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "detail": "https://mtzy.me",
@@ -350,9 +330,9 @@
       ]
     },
     {
-      "name": "🎬豪华资源",
-      "api": "https://hhzyapi.com/api.php/provide/vod",
-      "detail": "https://www.haohuazy.com",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net",
       "adult": false,
       "consensus": 5,
       "sources": [
@@ -363,26 +343,11 @@
         "vodtv/api"
       ],
       "observed_names": [
-        "TV-豪华资源",
-        "🎬豪华资源"
-      ]
-    },
-    {
-      "name": "🎬速播资源",
-      "api": "https://subocaiji.com/api.php/provide/vod",
-      "detail": "https://www.subozy.com",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-速博资源",
-        "🎬速播资源"
+        "TV-影视工厂",
+        "TV-量子资源",
+        "影视工厂",
+        "量子资源",
+        "🎬量子影视"
       ]
     },
     {
@@ -491,9 +456,9 @@
       ]
     },
     {
-      "name": "🎬暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv",
+      "name": "🎬新浪资源",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "detail": "https://xinlangapi.com",
       "adult": false,
       "consensus": 4,
       "sources": [
@@ -503,8 +468,9 @@
         "vodtv/api"
       ],
       "observed_names": [
-        "TV-暴风资源",
-        "🎬暴风资源"
+        "TV-新浪点播",
+        "新浪资源阿",
+        "🎬新浪资源"
       ]
     },
     {
@@ -575,6 +541,23 @@
       ]
     },
     {
+      "name": "🎬红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "detail": "https://www.hongniuzy.com",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-红牛资源",
+        "🎬红牛资源"
+      ]
+    },
+    {
       "name": "🎬虎牙资源",
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "detail": "https://www.huyaapi.com",
@@ -592,9 +575,9 @@
       ]
     },
     {
-      "name": "🎬量子影视",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://lzizy.net",
+      "name": "🎬豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "detail": "https://www.haohuazy.com",
       "adult": false,
       "consensus": 4,
       "sources": [
@@ -604,27 +587,41 @@
         "vodtv/api"
       ],
       "observed_names": [
-        "TV-量子资源",
-        "影视工厂",
-        "量子资源",
-        "🎬量子影视"
+        "TV-豪华资源",
+        "🎬豪华资源"
       ]
     },
     {
-      "name": "🎬金鹰点播",
-      "api": "https://jinyingzy.com/api.php/provide/vod",
-      "detail": "https://jinyingzy.com",
+      "name": "🎬速播资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "detail": "https://www.subozy.com",
       "adult": false,
       "consensus": 4,
       "sources": [
+        "hafrey1/LunaTV-config",
         "heardic/shipinyuan",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-速博资源",
+        "🎬速播资源"
+      ]
+    },
+    {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "detail": "https://cj.lzcaiji.com",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
         "oooopera/moontv_config",
         "qianqikun/LunaTV-config",
         "vodtv/api"
       ],
       "observed_names": [
-        "TV-金鹰点播",
-        "🎬金鹰点播"
+        "🎬量子资源"
       ]
     },
     {
@@ -778,16 +775,16 @@
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-06T11:45:48.048868+00:00",
+    "generated_at": "2026-12-07T13:08:31.742581+00:00",
     "target_file": "full-plus18.json",
-    "total_apis": 145,
-    "current_success": 94,
+    "total_apis": 142,
+    "current_success": 91,
     "current_failure": 51,
-    "enabled_apis": 97,
-    "healthy_apis": 88,
-    "subhealthy_apis": 9,
-    "unhealthy_apis": 48,
-    "average_availability_rate": 0.6541871921182266,
+    "enabled_apis": 92,
+    "healthy_apis": 86,
+    "subhealthy_apis": 6,
+    "unhealthy_apis": 50,
+    "average_availability_rate": 0.6463782696177063,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
