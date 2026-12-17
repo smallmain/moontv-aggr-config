@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T14:14:34.818910+00:00",
+  "generated_at": "2026-12-17T09:40:55.078028+00:00",
   "summary": {
     "source_repositories": 5,
-    "unique_api_sites": 144,
+    "unique_api_sites": 145,
     "safe_api_sites": 93,
-    "adult_api_sites": 51,
+    "adult_api_sites": 52,
     "failed_sources": 0
   },
   "sources": [
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 82,
-      "score": 1023
+      "api_count": 83,
+      "score": 1027
     },
     {
       "name": "heardic/shipinyuan",
@@ -63,7 +63,7 @@
     "full": {
       "json": "full.json",
       "txt": "full.txt",
-      "api_count": 64
+      "api_count": 63
     },
     "full_plus18": {
       "json": "full-plus18.json",
@@ -779,16 +779,16 @@
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-16T14:14:34.347694+00:00",
+    "generated_at": "2026-12-17T09:40:54.707914+00:00",
     "target_file": "full-plus18.json",
-    "total_apis": 144,
-    "current_success": 91,
-    "current_failure": 53,
+    "total_apis": 145,
+    "current_success": 89,
+    "current_failure": 56,
     "enabled_apis": 92,
     "healthy_apis": 86,
     "subhealthy_apis": 6,
-    "unhealthy_apis": 52,
-    "average_availability_rate": 0.644345238095238,
+    "unhealthy_apis": 53,
+    "average_availability_rate": 0.6369458128078818,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
