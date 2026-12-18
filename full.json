@@ -11,11 +11,6 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "detail": "https://ikunzy.com"
     },
-    "cj_rycjapi_com_provide_vod": {
-      "name": "🎬如意资源",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
-      "detail": "https://www.ryzyw.com"
-    },
     "caiji_kuaichezy_org_provide_vod": {
       "name": "🎬快车资源",
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
@@ -45,11 +40,6 @@
       "name": "🎬最大点播",
       "api": "https://zuidazy.me/api.php/provide/vod",
       "detail": "https://zuidazy.co"
-    },
-    "api_zuidapi_com_provide_vod": {
-      "name": "🎬最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
-      "detail": "https://zuida.xyz"
     },
     "m3u8_apiyhzy_com_provide_vod": {
       "name": "🎬樱花资源",
@@ -110,6 +100,16 @@
       "name": "🎬光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "detail": "https://api.guangsuapi.com"
+    },
+    "cj_rycjapi_com_provide_vod": {
+      "name": "🎬如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com"
+    },
+    "api_zuidapi_com_provide_vod": {
+      "name": "🎬最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "detail": "https://zuida.xyz"
     },
     "jszyapi_com_provide_vod": {
       "name": "🎬极速资源",
@@ -261,6 +261,21 @@
       "api": "https://api.okzyw.net/api.php/provide/vod",
       "detail": "https://okzyw.cc/index.php/label/help.html"
     },
+    "lehootv_com_provide_vod": {
+      "name": "🎬乐活影视",
+      "api": "https://lehootv.com/api.php/provide/vod",
+      "detail": "https://lehootv.com"
+    },
+    "api_1080zyku_com_provide_vod": {
+      "name": "🎬优质资源库",
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
+      "detail": "https://1080zyku.com"
+    },
+    "hw8_live_provide_vod": {
+      "name": "🎬华为吧资源",
+      "api": "https://hw8.live/api.php/provide/vod",
+      "detail": "https://hw8.live"
+    },
     "cdn_dzzyapi_com_provide_vod": {
       "name": "🎬大众资源采集接口",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
@@ -275,6 +290,11 @@
       "name": "🎬天涯影视",
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "detail": "https://tyyszyapi.com"
+    },
+    "zpsps_com_provide_vod": {
+      "name": "🎬宝片资源",
+      "api": "https://zpsps.com/api.php/provide/vod",
+      "detail": "https://zpsps.com"
     },
     "154_219_117_232_provide_vod": {
       "name": "🎬建安资源站",
