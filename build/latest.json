@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T10:20:39.972085+00:00",
+  "generated_at": "2026-12-26T09:48:38.415234+00:00",
   "summary": {
     "source_repositories": 5,
-    "unique_api_sites": 146,
-    "safe_api_sites": 96,
+    "unique_api_sites": 145,
+    "safe_api_sites": 95,
     "adult_api_sites": 50,
     "failed_sources": 0
   },
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 82,
-      "score": 1023
+      "api_count": 79,
+      "score": 1011
     },
     {
       "name": "heardic/shipinyuan",
@@ -63,12 +63,12 @@
     "full": {
       "json": "full.json",
       "txt": "full.txt",
-      "api_count": 63
+      "api_count": 62
     },
     "full_plus18": {
       "json": "full-plus18.json",
       "txt": "full-plus18.txt",
-      "api_count": 89
+      "api_count": 88
     }
   },
   "top_sites": [
@@ -367,27 +367,6 @@
       ]
     },
     {
-      "name": "🎬量子影视",
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "detail": "https://lzizy.net",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-影视工厂",
-        "TV-量子资源",
-        "影视工厂",
-        "量子资源",
-        "🎬量子影视"
-      ]
-    },
-    {
       "name": "🎬闪电资源",
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "detail": "https://shandianzy.com",
@@ -561,6 +540,22 @@
       ]
     },
     {
+      "name": "🎬猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "detail": "https://www.maoyanzy.com",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "oooopera/moontv_config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "🎬猫眼资源"
+      ]
+    },
+    {
       "name": "🎬电影天堂",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "detail": "http://caiji.dyttzyapi.com",
@@ -595,19 +590,22 @@
       ]
     },
     {
-      "name": "🎬量子资源",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-      "detail": "https://cj.lzcaiji.com",
+      "name": "🎬量子影视",
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "detail": "https://lzizy.net",
       "adult": false,
       "consensus": 4,
       "sources": [
         "hafrey1/LunaTV-config",
-        "oooopera/moontv_config",
+        "heardic/shipinyuan",
         "qianqikun/LunaTV-config",
         "vodtv/api"
       ],
       "observed_names": [
-        "🎬量子资源"
+        "TV-量子资源",
+        "影视工厂",
+        "量子资源",
+        "🎬量子影视"
       ]
     },
     {
@@ -745,21 +743,6 @@
       ]
     },
     {
-      "name": "🎬猫眼资源",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "detail": "https://www.maoyanzy.com",
-      "adult": false,
-      "consensus": 3,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "🎬猫眼资源"
-      ]
-    },
-    {
       "name": "🎬百度云zy",
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "detail": "https://bdzy1.com",
@@ -774,20 +757,35 @@
         "TV-百度云资源",
         "🎬百度云zy"
       ]
+    },
+    {
+      "name": "🎬豆瓣资源",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "detail": "https://dbzy.tv",
+      "adult": false,
+      "consensus": 3,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "🎬豆瓣资源"
+      ]
     }
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-25T10:20:39.432304+00:00",
+    "generated_at": "2026-12-26T09:48:38.061333+00:00",
     "target_file": "full-plus18.json",
-    "total_apis": 146,
+    "total_apis": 145,
     "current_success": 86,
-    "current_failure": 60,
-    "enabled_apis": 89,
-    "healthy_apis": 82,
+    "current_failure": 59,
+    "enabled_apis": 88,
+    "healthy_apis": 81,
     "subhealthy_apis": 7,
     "unhealthy_apis": 57,
-    "average_availability_rate": 0.598825831702544,
+    "average_availability_rate": 0.6014778325123152,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
