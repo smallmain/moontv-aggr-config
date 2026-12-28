@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:08:41.374479+00:00",
+  "generated_at": "2026-12-28T11:15:31.153729+00:00",
   "summary": {
     "source_repositories": 5,
     "unique_api_sites": 146,
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 81,
-      "score": 1019
+      "api_count": 80,
+      "score": 1015
     },
     {
       "name": "heardic/shipinyuan",
@@ -201,24 +201,6 @@
       "observed_names": [
         "TV-无尽资源",
         "🎬无尽资源"
-      ]
-    },
-    {
-      "name": "🎬暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv",
-      "adult": false,
-      "consensus": 5,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "oooopera/moontv_config",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-暴风资源",
-        "🎬暴风资源"
       ]
     },
     {
@@ -527,6 +509,23 @@
       ]
     },
     {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "detail": "https://bfzy.tv",
+      "adult": false,
+      "consensus": 4,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-暴风资源",
+        "🎬暴风资源"
+      ]
+    },
+    {
       "name": "🎬极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod",
       "detail": "https://jszyapi.com",
@@ -778,16 +777,16 @@
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-27T10:08:40.864348+00:00",
+    "generated_at": "2026-12-28T11:15:30.519693+00:00",
     "target_file": "full-plus18.json",
     "total_apis": 146,
-    "current_success": 86,
-    "current_failure": 60,
+    "current_success": 87,
+    "current_failure": 59,
     "enabled_apis": 88,
     "healthy_apis": 81,
     "subhealthy_apis": 7,
     "unhealthy_apis": 58,
-    "average_availability_rate": 0.5958904109589042,
+    "average_availability_rate": 0.5949119373776908,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
