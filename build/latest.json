@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:38:06.546342+00:00",
+  "generated_at": "2026-12-31T10:41:25.373136+00:00",
   "summary": {
     "source_repositories": 5,
     "unique_api_sites": 146,
@@ -37,8 +37,8 @@
       "repo": "https://github.com/oooopera/moontv_config",
       "ref": null,
       "parser": "json",
-      "api_count": 79,
-      "score": 1011
+      "api_count": 81,
+      "score": 1019
     },
     {
       "name": "heardic/shipinyuan",
@@ -63,12 +63,12 @@
     "full": {
       "json": "full.json",
       "txt": "full.txt",
-      "api_count": 61
+      "api_count": 60
     },
     "full_plus18": {
       "json": "full-plus18.json",
       "txt": "full-plus18.txt",
-      "api_count": 87
+      "api_count": 86
     }
   },
   "top_sites": [
@@ -107,6 +107,25 @@
       "observed_names": [
         "TV-ikun资源",
         "🎬iKun资源"
+      ]
+    },
+    {
+      "name": "🎬如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "detail": "https://www.ryzyw.com",
+      "adult": false,
+      "consensus": 5,
+      "sources": [
+        "hafrey1/LunaTV-config",
+        "heardic/shipinyuan",
+        "oooopera/moontv_config",
+        "qianqikun/LunaTV-config",
+        "vodtv/api"
+      ],
+      "observed_names": [
+        "TV-如意资源",
+        "如意资源",
+        "🎬如意资源"
       ]
     },
     {
@@ -474,23 +493,6 @@
       ]
     },
     {
-      "name": "🎬如意资源",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod",
-      "detail": "https://www.ryzyw.com",
-      "adult": false,
-      "consensus": 4,
-      "sources": [
-        "hafrey1/LunaTV-config",
-        "heardic/shipinyuan",
-        "qianqikun/LunaTV-config",
-        "vodtv/api"
-      ],
-      "observed_names": [
-        "TV-如意资源",
-        "🎬如意资源"
-      ]
-    },
-    {
       "name": "🎬旺旺短剧",
       "api": "https://wwzy.tv/api.php/provide/vod",
       "detail": "https://wwzy.tv",
@@ -776,16 +778,16 @@
   ],
   "errors": [],
   "health": {
-    "generated_at": "2026-12-30T10:38:06.037296+00:00",
+    "generated_at": "2026-12-31T10:41:25.000607+00:00",
     "target_file": "full-plus18.json",
     "total_apis": 146,
-    "current_success": 85,
-    "current_failure": 61,
-    "enabled_apis": 87,
-    "healthy_apis": 80,
-    "subhealthy_apis": 7,
-    "unhealthy_apis": 59,
-    "average_availability_rate": 0.5914872798434443,
+    "current_success": 86,
+    "current_failure": 60,
+    "enabled_apis": 86,
+    "healthy_apis": 81,
+    "subhealthy_apis": 5,
+    "unhealthy_apis": 60,
+    "average_availability_rate": 0.5909980430528377,
     "validation_mode": "moontvplus-search",
     "search_keywords": [
       "斗罗",
